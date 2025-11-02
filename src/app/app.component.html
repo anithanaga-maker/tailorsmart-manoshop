@@ -1,0 +1,10 @@
+<!-- app.component.html -->
+<ng-container *ngIf="!isLoginPage">
+  <app-navbar></app-navbar>
+</ng-container>
+
+<router-outlet></router-outlet>
+
+<ng-container *ngIf="!isLoginPage">
+  <app-footer></app-footer>
+</ng-container>

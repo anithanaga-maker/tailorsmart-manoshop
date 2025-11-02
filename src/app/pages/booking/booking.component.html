@@ -1,0 +1,16 @@
+<section class="booking">
+  <h2>Book an Appointment</h2>
+  <p class="subtitle">Schedule a consultation and get your perfect fit.</p>
+
+  <form #bookingForm="ngForm" (ngSubmit)="onSubmit(bookingForm)" class="booking-form">
+    <input type="text" name="name" ngModel placeholder="Your Name" required>
+    
+    <input type="email" name="email" ngModel placeholder="Email" required>
+    
+    <input type="date" name="date" ngModel required>
+    
+    <textarea name="message" ngModel placeholder="Additional Details"></textarea>
+    
+    <button type="submit" class="btn-primary">Submit</button>
+  </form>
+</section>

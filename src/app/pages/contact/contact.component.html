@@ -1,0 +1,11 @@
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p class="subtitle">Have questions or want to book a consultation? We’re here to help!</p>
+
+  <form class="contact-form" (ngSubmit)="onSubmit(contactForm)" #contactForm="ngForm">
+    <input type="text" name="name" ngModel placeholder="Your Name" required>
+    <input type="email" name="email" ngModel placeholder="Your Email" required>
+    <textarea name="message" ngModel placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn-primary">Send Message</button>
+  </form>
+</section>
